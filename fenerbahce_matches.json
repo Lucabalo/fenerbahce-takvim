@@ -21,7 +21,7 @@
     "source": "TheSportsDB",
     "sourceUrl": "https://www.thesportsdb.com/event/2565587",
     "timeConfidence": "utc_converted_from_thesportsdb",
-    "updatedAt": "2026-11-30T02:32:39.613428+00:00"
+    "updatedAt": "2026-12-01T09:46:05.346101+00:00"
   },
   {
     "id": "football-2527842",
@@ -45,6 +45,6 @@
     "source": "TheSportsDB",
     "sourceUrl": "https://www.thesportsdb.com/event/2527842",
     "timeConfidence": "utc_converted_from_thesportsdb",
-    "updatedAt": "2026-11-30T02:32:39.613428+00:00"
+    "updatedAt": "2026-12-01T09:46:05.346101+00:00"
   }
 ]
