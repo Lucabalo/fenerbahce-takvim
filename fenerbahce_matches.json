@@ -1,29 +1,5 @@
 [
   {
-    "id": "basketball_men-2565587",
-    "sourceEventId": "2565587",
-    "branch": "basketball_men",
-    "sport": "basketball_men",
-    "team": "Fenerbahçe Beko",
-    "homeTeam": "Fenerbahçe Basketbol",
-    "awayTeam": "KK Crvena zvezda",
-    "opponent": "KK Crvena zvezda",
-    "competition": "EuroLeague Basketball",
-    "season": "2026-2027",
-    "startTimeUtc": "2026-12-03T17:45:00+00:00",
-    "startTimeTurkey": "2026-12-03T20:45:00+03:00",
-    "venue": "Ülker Sports Arena",
-    "status": "finished",
-    "score": {
-      "home": 95,
-      "away": 85
-    },
-    "source": "TheSportsDB",
-    "sourceUrl": "https://www.thesportsdb.com/event/2565587",
-    "timeConfidence": "utc_converted_from_thesportsdb",
-    "updatedAt": "2026-12-03T20:55:17.568728+00:00"
-  },
-  {
     "id": "football-2527842",
     "sourceEventId": "2527842",
     "branch": "football",
@@ -45,6 +21,30 @@
     "source": "TheSportsDB",
     "sourceUrl": "https://www.thesportsdb.com/event/2527842",
     "timeConfidence": "utc_converted_from_thesportsdb",
-    "updatedAt": "2026-12-03T20:55:17.568728+00:00"
+    "updatedAt": "2026-12-04T10:33:22.170019+00:00"
+  },
+  {
+    "id": "basketball_men-2571276",
+    "sourceEventId": "2571276",
+    "branch": "basketball_men",
+    "sport": "basketball_men",
+    "team": "Fenerbahçe Beko",
+    "homeTeam": "Fenerbahçe Basketbol",
+    "awayTeam": "Trabzonspor BK",
+    "opponent": "Trabzonspor BK",
+    "competition": "Turkish Basketbol Super Ligi",
+    "season": "2026-2027",
+    "startTimeUtc": "2026-12-06T10:00:00+00:00",
+    "startTimeTurkey": "2026-12-06T13:00:00+03:00",
+    "venue": "Ülker Sports Arena",
+    "status": "scheduled",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "source": "TheSportsDB",
+    "sourceUrl": "https://www.thesportsdb.com/event/2571276",
+    "timeConfidence": "utc_converted_from_thesportsdb",
+    "updatedAt": "2026-12-04T10:33:22.170019+00:00"
   }
 ]
