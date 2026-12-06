@@ -1,29 +1,5 @@
 [
   {
-    "id": "football-2527842",
-    "sourceEventId": "2527842",
-    "branch": "football",
-    "sport": "football",
-    "team": "Fenerbahçe",
-    "homeTeam": "İstanbul Başakşehir",
-    "awayTeam": "Fenerbahçe",
-    "opponent": "İstanbul Başakşehir",
-    "competition": "Turkish Super Lig",
-    "season": "2026-2027",
-    "startTimeUtc": "2026-12-05T16:00:00+00:00",
-    "startTimeTurkey": "2026-12-05T19:00:00+03:00",
-    "venue": "Başakşehir Fatih Terim Stadyumu",
-    "status": "scheduled",
-    "score": {
-      "home": null,
-      "away": null
-    },
-    "source": "TheSportsDB",
-    "sourceUrl": "https://www.thesportsdb.com/event/2527842",
-    "timeConfidence": "utc_converted_from_thesportsdb",
-    "updatedAt": "2026-12-05T02:48:49.139206+00:00"
-  },
-  {
     "id": "basketball_men-2571276",
     "sourceEventId": "2571276",
     "branch": "basketball_men",
@@ -45,6 +21,30 @@
     "source": "TheSportsDB",
     "sourceUrl": "https://www.thesportsdb.com/event/2571276",
     "timeConfidence": "utc_converted_from_thesportsdb",
-    "updatedAt": "2026-12-05T02:48:49.139206+00:00"
+    "updatedAt": "2026-12-06T02:09:35.647467+00:00"
+  },
+  {
+    "id": "football-2594673",
+    "sourceEventId": "2594673",
+    "branch": "football",
+    "sport": "football",
+    "team": "Fenerbahçe",
+    "homeTeam": "LASK",
+    "awayTeam": "Fenerbahçe",
+    "opponent": "LASK",
+    "competition": "UEFA Champions League",
+    "season": "2026-2027",
+    "startTimeUtc": "2026-12-09T20:00:00+00:00",
+    "startTimeTurkey": "2026-12-09T23:00:00+03:00",
+    "venue": "Raiffeisen Arena Linz",
+    "status": "scheduled",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "source": "TheSportsDB",
+    "sourceUrl": "https://www.thesportsdb.com/event/2594673",
+    "timeConfidence": "utc_converted_from_thesportsdb",
+    "updatedAt": "2026-12-06T02:09:35.647467+00:00"
   }
 ]
