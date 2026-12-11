@@ -1,27 +1,27 @@
 [
   {
-    "id": "basketball_men-2565596",
-    "sourceEventId": "2565596",
+    "id": "basketball_men-2571283",
+    "sourceEventId": "2571283",
     "branch": "basketball_men",
     "sport": "basketball_men",
     "team": "Fenerbahçe Beko",
-    "homeTeam": "Fenerbahçe Basketbol",
-    "awayTeam": "Anadolu Efes SK",
-    "opponent": "Anadolu Efes SK",
-    "competition": "EuroLeague Basketball",
+    "homeTeam": "Bordo Sportif",
+    "awayTeam": "Fenerbahçe Basketbol",
+    "opponent": "Bordo Sportif",
+    "competition": "Turkish Basketbol Super Ligi",
     "season": "2026-2027",
-    "startTimeUtc": "2026-12-10T17:45:00+00:00",
-    "startTimeTurkey": "2026-12-10T20:45:00+03:00",
-    "venue": "Ülker Sports Arena",
+    "startTimeUtc": "2026-12-11T16:00:00+00:00",
+    "startTimeTurkey": "2026-12-11T19:00:00+03:00",
+    "venue": "",
     "status": "scheduled",
     "score": {
       "home": null,
       "away": null
     },
     "source": "TheSportsDB",
-    "sourceUrl": "https://www.thesportsdb.com/event/2565596",
+    "sourceUrl": "https://www.thesportsdb.com/event/2571283",
     "timeConfidence": "utc_converted_from_thesportsdb",
-    "updatedAt": "2026-12-10T09:15:53.528721+00:00"
+    "updatedAt": "2026-12-11T10:48:28.273242+00:00"
   },
   {
     "id": "football-2527850",
@@ -45,6 +45,6 @@
     "source": "TheSportsDB",
     "sourceUrl": "https://www.thesportsdb.com/event/2527850",
     "timeConfidence": "utc_converted_from_thesportsdb",
-    "updatedAt": "2026-12-10T09:15:53.528721+00:00"
+    "updatedAt": "2026-12-11T10:48:28.273242+00:00"
   }
 ]
