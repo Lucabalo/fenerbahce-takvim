@@ -1,29 +1,5 @@
 [
   {
-    "id": "football-2527850",
-    "sourceEventId": "2527850",
-    "branch": "football",
-    "sport": "football",
-    "team": "Fenerbahçe",
-    "homeTeam": "Fenerbahçe",
-    "awayTeam": "Trabzonspor",
-    "opponent": "Trabzonspor",
-    "competition": "Turkish Super Lig",
-    "season": "2026-2027",
-    "startTimeUtc": "2026-12-13T16:00:00+00:00",
-    "startTimeTurkey": "2026-12-13T19:00:00+03:00",
-    "venue": "Chobani Stadyumu",
-    "status": "scheduled",
-    "score": {
-      "home": null,
-      "away": null
-    },
-    "source": "TheSportsDB",
-    "sourceUrl": "https://www.thesportsdb.com/event/2527850",
-    "timeConfidence": "utc_converted_from_thesportsdb",
-    "updatedAt": "2026-12-13T08:59:49.794981+00:00"
-  },
-  {
     "id": "basketball_men-2565606",
     "sourceEventId": "2565606",
     "branch": "basketball_men",
@@ -45,6 +21,30 @@
     "source": "TheSportsDB",
     "sourceUrl": "https://www.thesportsdb.com/event/2565606",
     "timeConfidence": "utc_converted_from_thesportsdb",
-    "updatedAt": "2026-12-13T08:59:49.794981+00:00"
+    "updatedAt": "2026-12-14T09:24:30.528191+00:00"
+  },
+  {
+    "id": "football-2527865",
+    "sourceEventId": "2527865",
+    "branch": "football",
+    "sport": "football",
+    "team": "Fenerbahçe",
+    "homeTeam": "Kasımpaşa",
+    "awayTeam": "Fenerbahçe",
+    "opponent": "Kasımpaşa",
+    "competition": "Turkish Super Lig",
+    "season": "2026-2027",
+    "startTimeUtc": "2026-12-18T17:00:00+00:00",
+    "startTimeTurkey": "2026-12-18T20:00:00+03:00",
+    "venue": "Recep Tayyip Erdoğan Stadyumu",
+    "status": "scheduled",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "source": "TheSportsDB",
+    "sourceUrl": "https://www.thesportsdb.com/event/2527865",
+    "timeConfidence": "utc_converted_from_thesportsdb",
+    "updatedAt": "2026-12-14T09:24:30.528191+00:00"
   }
 ]
