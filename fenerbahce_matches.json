@@ -1,29 +1,5 @@
 [
   {
-    "id": "football-2527865",
-    "sourceEventId": "2527865",
-    "branch": "football",
-    "sport": "football",
-    "team": "Fenerbahçe",
-    "homeTeam": "Kasımpaşa",
-    "awayTeam": "Fenerbahçe",
-    "opponent": "Kasımpaşa",
-    "competition": "Turkish Super Lig",
-    "season": "2026-2027",
-    "startTimeUtc": "2026-12-18T17:00:00+00:00",
-    "startTimeTurkey": "2026-12-18T20:00:00+03:00",
-    "venue": "Recep Tayyip Erdoğan Stadyumu",
-    "status": "scheduled",
-    "score": {
-      "home": null,
-      "away": null
-    },
-    "source": "TheSportsDB",
-    "sourceUrl": "https://www.thesportsdb.com/event/2527865",
-    "timeConfidence": "utc_converted_from_thesportsdb",
-    "updatedAt": "2026-12-18T00:18:34.623428+00:00"
-  },
-  {
     "id": "basketball_men-2571294",
     "sourceEventId": "2571294",
     "branch": "basketball_men",
@@ -45,6 +21,30 @@
     "source": "TheSportsDB",
     "sourceUrl": "https://www.thesportsdb.com/event/2571294",
     "timeConfidence": "utc_converted_from_thesportsdb",
-    "updatedAt": "2026-12-18T00:18:34.623428+00:00"
+    "updatedAt": "2026-12-19T00:11:03.163058+00:00"
+  },
+  {
+    "id": "football-2646415",
+    "sourceEventId": "2646415",
+    "branch": "football",
+    "sport": "football",
+    "team": "Fenerbahçe",
+    "homeTeam": "Fenerbahçe",
+    "awayTeam": "Erzincanspor",
+    "opponent": "Erzincanspor",
+    "competition": "Turkish Cup",
+    "season": "2026-2027",
+    "startTimeUtc": "2026-12-22T17:30:00+00:00",
+    "startTimeTurkey": "2026-12-22T20:30:00+03:00",
+    "venue": "Chobani Stadyumu",
+    "status": "scheduled",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "source": "TheSportsDB",
+    "sourceUrl": "https://www.thesportsdb.com/event/2646415",
+    "timeConfidence": "utc_converted_from_thesportsdb",
+    "updatedAt": "2026-12-19T00:11:03.163058+00:00"
   }
 ]

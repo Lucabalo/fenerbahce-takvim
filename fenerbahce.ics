@@ -5,12 +5,12 @@ X-WR-TIMEZONE:Europe/Istanbul
 X-WR-CALDESC:Fenerbahçe futbol ve erkek basketbol maç takvimi
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Süper Lig\nYayıncı: beIN SPORTS\n\nBu takvim HvFB Derneği için Ahmet Saatçıoğlu tarafından hazırlanmıştır.
+DESCRIPTION:Turkish Basketbol Super Ligi\nYayıncı: Yayın bilgisi eklenecek\n\nBu takvim HvFB Derneği için Ahmet Saatçıoğlu tarafından hazırlanmıştır.
 DURATION:PT2H
-LOCATION:Recep Tayyip Erdoğan Stadyumu
-DTSTART:20261218T170000Z
-SUMMARY:⚽ Kasımpaşa - Fenerbahçe
-UID:fenerbahce-football-2527865@fenerbahce-takvim
+LOCATION:Ülker Sports Arena
+DTSTART:20261220T123000Z
+SUMMARY:🏀 Fenerbahçe Basketbol - Türk Telekom BK
+UID:fenerbahce-basketball_men-2571294@fenerbahce-takvim
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Fenerbahçe maçı 60 dakika sonra
@@ -18,12 +18,12 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Turkish Basketbol Super Ligi\nYayıncı: Yayın bilgisi eklenecek\n\nBu takvim HvFB Derneği için Ahmet Saatçıoğlu tarafından hazırlanmıştır.
+DESCRIPTION:Turkish Cup\nYayıncı: A Spor\n\nBu takvim HvFB Derneği için Ahmet Saatçıoğlu tarafından hazırlanmıştır.
 DURATION:PT2H
-LOCATION:Ülker Sports Arena
-DTSTART:20261220T123000Z
-SUMMARY:🏀 Fenerbahçe Basketbol - Türk Telekom BK
-UID:fenerbahce-basketball_men-2571294@fenerbahce-takvim
+LOCATION:Chobani Stadyumu
+DTSTART:20261222T173000Z
+SUMMARY:⚽ Fenerbahçe - Erzincanspor
+UID:fenerbahce-football-2646415@fenerbahce-takvim
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Fenerbahçe maçı 60 dakika sonra
