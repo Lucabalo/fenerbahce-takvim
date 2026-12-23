@@ -1,41 +1,41 @@
 [
   {
-    "id": "basketball_men-2565626",
-    "sourceEventId": "2565626",
+    "id": "basketball_men-2571304",
+    "sourceEventId": "2571304",
     "branch": "basketball_men",
     "sport": "basketball_men",
     "team": "Fenerbahçe Beko",
-    "homeTeam": "Besiktas Basketbol",
+    "homeTeam": "Merkezefendi Belediyesi Denizli Basket",
     "awayTeam": "Fenerbahçe Basketbol",
-    "opponent": "Besiktas Basketbol",
-    "competition": "EuroLeague Basketball",
+    "opponent": "Merkezefendi Belediyesi Denizli Basket",
+    "competition": "Turkish Basketbol Super Ligi",
     "season": "2026-2027",
-    "startTimeUtc": "2026-12-22T17:00:00+00:00",
-    "startTimeTurkey": "2026-12-22T20:00:00+03:00",
-    "venue": "Besiktas Akatlar Arena",
+    "startTimeUtc": "2026-12-25T16:00:00+00:00",
+    "startTimeTurkey": "2026-12-25T19:00:00+03:00",
+    "venue": "Pamukkale University Arena",
     "status": "scheduled",
     "score": {
       "home": null,
       "away": null
     },
     "source": "TheSportsDB",
-    "sourceUrl": "https://www.thesportsdb.com/event/2565626",
+    "sourceUrl": "https://www.thesportsdb.com/event/2571304",
     "timeConfidence": "utc_converted_from_thesportsdb",
-    "updatedAt": "2026-12-22T02:35:26.165493+00:00"
+    "updatedAt": "2026-12-23T01:08:27.448366+00:00"
   },
   {
-    "id": "football-2646415",
-    "sourceEventId": "2646415",
+    "id": "football-2527868",
+    "sourceEventId": "2527868",
     "branch": "football",
     "sport": "football",
     "team": "Fenerbahçe",
     "homeTeam": "Fenerbahçe",
-    "awayTeam": "Erzincanspor",
-    "opponent": "Erzincanspor",
-    "competition": "Turkish Cup",
+    "awayTeam": "Amed",
+    "opponent": "Amed",
+    "competition": "Turkish Super Lig",
     "season": "2026-2027",
-    "startTimeUtc": "2026-12-22T17:30:00+00:00",
-    "startTimeTurkey": "2026-12-22T20:30:00+03:00",
+    "startTimeUtc": "2027-01-17T12:00:00+00:00",
+    "startTimeTurkey": "2027-01-17T15:00:00+03:00",
     "venue": "Chobani Stadyumu",
     "status": "scheduled",
     "score": {
@@ -43,8 +43,8 @@
       "away": null
     },
     "source": "TheSportsDB",
-    "sourceUrl": "https://www.thesportsdb.com/event/2646415",
+    "sourceUrl": "https://www.thesportsdb.com/event/2527868",
     "timeConfidence": "utc_converted_from_thesportsdb",
-    "updatedAt": "2026-12-22T02:35:26.165493+00:00"
+    "updatedAt": "2026-12-23T01:08:27.448366+00:00"
   }
 ]
