@@ -21,7 +21,7 @@
     "source": "TheSportsDB",
     "sourceUrl": "https://www.thesportsdb.com/event/2571304",
     "timeConfidence": "utc_converted_from_thesportsdb",
-    "updatedAt": "2026-12-24T01:14:37.104314+00:00"
+    "updatedAt": "2026-12-25T01:09:11.696787+00:00"
   },
   {
     "id": "football-2527868",
@@ -34,8 +34,8 @@
     "opponent": "Amed",
     "competition": "Turkish Super Lig",
     "season": "2026-2027",
-    "startTimeUtc": "2027-01-17T12:00:00+00:00",
-    "startTimeTurkey": "2027-01-17T15:00:00+03:00",
+    "startTimeUtc": "2027-01-16T16:00:00+00:00",
+    "startTimeTurkey": "2027-01-16T19:00:00+03:00",
     "venue": "Chobani Stadyumu",
     "status": "scheduled",
     "score": {
@@ -45,6 +45,6 @@
     "source": "TheSportsDB",
     "sourceUrl": "https://www.thesportsdb.com/event/2527868",
     "timeConfidence": "utc_converted_from_thesportsdb",
-    "updatedAt": "2026-12-24T01:14:37.104314+00:00"
+    "updatedAt": "2026-12-25T01:09:11.696787+00:00"
   }
 ]
