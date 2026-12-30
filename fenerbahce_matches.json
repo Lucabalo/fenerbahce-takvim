@@ -1,17 +1,17 @@
 [
   {
-    "id": "basketball_men-2565636",
-    "sourceEventId": "2565636",
+    "id": "basketball_men-2571310",
+    "sourceEventId": "2571310",
     "branch": "basketball_men",
     "sport": "basketball_men",
     "team": "Fenerbahçe Beko",
     "homeTeam": "Fenerbahçe Basketbol",
-    "awayTeam": "Panathinaikos BC",
-    "opponent": "Panathinaikos BC",
-    "competition": "EuroLeague Basketball",
+    "awayTeam": "Galatasaray SK",
+    "opponent": "Galatasaray SK",
+    "competition": "Turkish Basketbol Super Ligi",
     "season": "2026-2027",
-    "startTimeUtc": "2026-12-29T17:45:00+00:00",
-    "startTimeTurkey": "2026-12-29T20:45:00+03:00",
+    "startTimeUtc": "2027-01-02T12:30:00+00:00",
+    "startTimeTurkey": "2027-01-02T15:30:00+03:00",
     "venue": "Ülker Sports Arena",
     "status": "scheduled",
     "score": {
@@ -19,9 +19,9 @@
       "away": null
     },
     "source": "TheSportsDB",
-    "sourceUrl": "https://www.thesportsdb.com/event/2565636",
+    "sourceUrl": "https://www.thesportsdb.com/event/2571310",
     "timeConfidence": "utc_converted_from_thesportsdb",
-    "updatedAt": "2026-12-29T03:31:35.909917+00:00"
+    "updatedAt": "2026-12-30T01:47:51.416724+00:00"
   },
   {
     "id": "football-2941187",
@@ -45,6 +45,6 @@
     "source": "TheSportsDB",
     "sourceUrl": "https://www.thesportsdb.com/event/2941187",
     "timeConfidence": "utc_converted_from_thesportsdb",
-    "updatedAt": "2026-12-29T03:31:35.909917+00:00"
+    "updatedAt": "2026-12-30T01:47:51.416724+00:00"
   }
 ]
