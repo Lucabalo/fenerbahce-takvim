@@ -21,7 +21,7 @@ BEGIN:VEVENT
 DESCRIPTION:Turkish Cup\nYayıncı: A Spor\n\nBu takvim HvFB Derneği için Ahmet Saatçıoğlu tarafından hazırlanmıştır.
 DURATION:PT2H
 LOCATION:Chobani Stadyumu
-DTSTART:20270113T160000Z
+DTSTART:20270113T173000Z
 SUMMARY:⚽ Fenerbahçe - Kocaelispor
 UID:fenerbahce-football-2941187@fenerbahce-takvim
 BEGIN:VALARM
